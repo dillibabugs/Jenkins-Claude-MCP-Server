@@ -8,6 +8,8 @@ https://nodejs.org/en/download
 
 Check the version: go to terminal and execute command: node --version
 
+Clone the Repo: thisrepourl.git
+
 Open terminal in current folder and execute below command to install and build code
 
 # npm install
@@ -39,3 +41,7 @@ Now open the claude desktop and go to below path to check if mcp server is added
 Go to Calude desktop --> go to files --> go to settings --> scroll down to Extensions-> Click on manage -> scroll down to Local MCP servers --> Check server is added succssfully or not
 
 Now go to the chat options and send prompts to manage Jenkins
+
+
+
+<img width="1690" height="777" alt="image" src="https://github.com/user-attachments/assets/71085c16-007f-4e55-b859-1bb81c4311db" />
