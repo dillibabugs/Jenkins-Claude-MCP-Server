@@ -55,26 +55,28 @@ Now we are going to integrate Claude Desktop with our MCP server code. Follow th
 7. Click on the **Edit config** button.
 8. You will be taken to the file with name `claude_desktop_config` on your machine. Double-click and open the file.
 
-#Claude Desktop App Extensions - Manage Settings
+### Claude Desktop App Extensions - Manage Settings
 
-<img width="1454" height="949" alt="image" src="https://github.com/user-attachments/assets/d0a4f7fe-8216-40a0-b553-599c9af4fbf6" />
+<img width="1454" height="949" alt="Claude Desktop App Extensions - Manage Settings" src="https://github.com/user-attachments/assets/d0a4f7fe-8216-40a0-b553-599c9af4fbf6" />
 
-#Calude MCP Settings
+### Claude MCP Settings
 
-<img width="1457" height="953" alt="image" src="https://github.com/user-attachments/assets/c1ad7be5-c759-49fa-9522-d7615d3d14b1" />
+<img width="1457" height="953" alt="Claude MCP Settings" src="https://github.com/user-attachments/assets/c1ad7be5-c759-49fa-9522-d7615d3d14b1" />
 
+# Add Jenkins MCP Server Configuration (For Mac)
 
-# Add Jenkins MCP Server Configuration
+> **Note:** The configuration below is for **macOS**. (Windows MCP configuration will be added later.)
 
-Add this block with required details inside `"mcpServers": { }`:
+That JSON is Claude Desktop's local config file (`~/Library/Application Support/Claude/claude_desktop_config.json` on Mac), not VS Code's config. If your `claude_desktop_config.json` already contains keys like `"coworkUserFilesPath"` and `"preferences"`, add `"mcpServers"` directly as a top-level key alongside them:
 
 ```json
 {
+  "coworkUserFilesPath": "/Users/babugs/Claude",
   "mcpServers": {
     "jenkins-server": {
       "command": "node",
       "args": [
-        "C:/Users/sonal/Documents/DevOps/DevOpswithAI/jenkins-mcp-server-new/index.js"
+        "/Users/babugs/path/to/jenkins-mcp-server-new/index.js"
       ],
       "env": {
         "JENKINS_URL": "<your jenkins URL>",
@@ -82,21 +84,30 @@ Add this block with required details inside `"mcpServers": { }`:
         "JENKINS_API_TOKEN": "<your jenkins api token>"
       }
     }
+  },
+  "preferences": {
+    "coworkBrowserToolsEnabled": false
   }
 }
 ```
-### Claude Desktop Chat Interface
+
+> **Note:** Keep your full existing `"preferences"` block intact right below `"mcpServers"` (only the top-level structure is shown above for clarity). After saving, fully quit and reopen Claude Desktop so it loads the server.
+
+### Config Before on MAC
+
+<img width="829" height="1040" alt="image" src="https://github.com/user-attachments/assets/4de7aeb5-494a-41d3-9e27-1d9f0fea9585" />
+
+
+### Claude Config WIndows
 
 <img width="1690" height="777" alt="Claude Desktop Chat Interface" src="https://github.com/user-attachments/assets/71085c16-007f-4e55-b859-1bb81c4311db" />
-
-
 
 Save the file.
 
 # Restart Claude Desktop
 
 1. Close **Claude Desktop**.
-2. Also stop it from **Task Manager**.
+2. Quit the app completely (`Cmd + Q` / Activity Monitor on Mac, or Task Manager on Windows).
 3. Wait for a few seconds.
 
 # Verify MCP Server in Claude Desktop
@@ -114,4 +125,3 @@ Now open Claude Desktop and follow the steps below to check if the MCP server is
 # Manage Jenkins via Chat
 
 Now go to the chat options and send prompts to manage Jenkins.
-
