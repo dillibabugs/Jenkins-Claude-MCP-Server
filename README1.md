@@ -42,6 +42,21 @@ npm install
 
 ---
 
+# Generate Jenkins API Token (Admin User)
+
+Since we are going to manage all Jenkins operations via Claude, you must generate an API token from an **admin user** or a user with **administrator privileges**.
+
+1. Log in to your **Jenkins Dashboard** using your **admin** user account.
+2. Click on your **Username** in the top-right corner of the page.
+3. Click on **Security** (or **Configure** on older Jenkins versions) from the left-hand menu.
+4. Scroll down to the **API Token** section.
+5. Click on the **Add new Token** button.
+6. Enter a descriptive name for your token (e.g., `claude-mcp-token`).
+7. Click **Generate**.
+8. **Copy and save the generated token immediately** — Jenkins will not display it again once you leave or refresh the page. You will use this value for `JENKINS_API_TOKEN` in the configuration file below.
+
+---
+
 Now we are going to integrate Claude Desktop with our MCP server code. Follow the settings below:
 
 # Open Claude Desktop Configuration
@@ -93,14 +108,13 @@ That JSON is Claude Desktop's local config file (`~/Library/Application Support/
 
 > **Note:** Keep your full existing `"preferences"` block intact right below `"mcpServers"` (only the top-level structure is shown above for clarity). After saving, fully quit and reopen Claude Desktop so it loads the server.
 
-### Config Before on MAC
+### Config Before on Mac
 
-<img width="829" height="1040" alt="image" src="https://github.com/user-attachments/assets/4de7aeb5-494a-41d3-9e27-1d9f0fea9585" />
+<img width="829" height="1040" alt="Config Before on Mac" src="https://github.com/user-attachments/assets/4de7aeb5-494a-41d3-9e27-1d9f0fea9585" />
 
+### Claude Config Windows
 
-### Claude Config WIndows
-
-<img width="1690" height="777" alt="Claude Desktop Chat Interface" src="https://github.com/user-attachments/assets/71085c16-007f-4e55-b859-1bb81c4311db" />
+<img width="1690" height="777" alt="Claude Config Windows" src="https://github.com/user-attachments/assets/71085c16-007f-4e55-b859-1bb81c4311db" />
 
 Save the file.
 
