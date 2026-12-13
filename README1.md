@@ -32,16 +32,28 @@ Open VS Code terminal in the current folder where the MCP code exists, and execu
 npm install
 ```
 
-<img width="1844" height="983" alt="image" src="https://github.com/user-attachments/assets/207417ee-9f31-4aaf-af29-8996e1dd3484" />
+### Code and Terminal Output
 
-<img width="1495" height="944" alt="image" src="https://github.com/user-attachments/assets/3e33cc4e-23e2-40d7-96ee-56c809b1f131" />
+<img width="1844" height="983" alt="Code and Terminal Output" src="https://github.com/user-attachments/assets/207417ee-9f31-4aaf-af29-8996e1dd3484" />
 
+### Installed Dependencies Preview
+
+<img width="1495" height="944" alt="Installed Dependencies Preview" src="https://github.com/user-attachments/assets/3e33cc4e-23e2-40d7-96ee-56c809b1f131" />
+
+---
+
+Now we are going to integrate Claude Desktop with our MCP server code. Follow the settings below:
 
 # Open Claude Desktop Configuration
 
-Go to Claude Desktop --> go to Files --> go to Settings --> scroll down to Extensions --> Click on Manage --> scroll down to Local MCP servers --> Click on Edit config button.
-
-You will be taken to the file with name `claude_desktop_config` on your machine. Double-click and open the file.
+1. Open **Claude Desktop**.
+2. Go to **Files**.
+3. Go to **Settings**.
+4. Scroll down to **Extensions**.
+5. Click on **Manage**.
+6. Scroll down to **Local MCP servers**.
+7. Click on the **Edit config** button.
+8. You will be taken to the file with name `claude_desktop_config` on your machine. Double-click and open the file.
 
 # Add Jenkins MCP Server Configuration
 
@@ -69,16 +81,26 @@ Save the file.
 
 # Restart Claude Desktop
 
-After this, close Claude Desktop --> also stop it from Task Manager --> wait for a few seconds.
+1. Close **Claude Desktop**.
+2. Also stop it from **Task Manager**.
+3. Wait for a few seconds.
 
 # Verify MCP Server in Claude Desktop
 
-Now open Claude Desktop and go to the below path to check if the MCP server is added or not:
+Now open Claude Desktop and follow the steps below to check if the MCP server is added or not:
 
-Go to Claude Desktop --> go to Files --> go to Settings --> scroll down to Extensions --> Click on Manage --> scroll down to Local MCP servers --> Check if the server is added successfully or not.
+1. Open **Claude Desktop**.
+2. Go to **Files**.
+3. Go to **Settings**.
+4. Scroll down to **Extensions**.
+5. Click on **Manage**.
+6. Scroll down to **Local MCP servers**.
+7. Check if the server is added successfully or not.
 
 # Manage Jenkins via Chat
 
 Now go to the chat options and send prompts to manage Jenkins.
 
-<img width="1690" height="777" alt="image" src="https://github.com/user-attachments/assets/71085c16-007f-4e55-b859-1bb81c4311db" />
+### Claude Desktop Chat Interface
+
+<img width="1690" height="777" alt="Claude Desktop Chat Interface" src="https://github.com/user-attachments/assets/71085c16-007f-4e55-b859-1bb81c4311db" />
