@@ -108,7 +108,7 @@ That JSON is Claude Desktop's local config file (`~/Library/Application Support/
 
 > **Note:** Keep your full existing `"preferences"` block intact right below `"mcpServers"` (only the top-level structure is shown above for clarity). After saving, fully quit and reopen Claude Desktop so it loads the server.
 
-### Config Before on Mac
+### Claude Config Mac - Before Change
 
 <img width="829" height="1040" alt="Config Before on Mac" src="https://github.com/user-attachments/assets/4de7aeb5-494a-41d3-9e27-1d9f0fea9585" />
 
@@ -139,3 +139,24 @@ Now open Claude Desktop and follow the steps below to check if the MCP server is
 # Manage Jenkins via Chat
 
 Now go to the chat options and send prompts to manage Jenkins.
+
+### Example Prompts to Get Started
+
+Here are some basic prompts you can try in Claude Desktop to manage your Jenkins server:
+
+* **Check Jenkins Connection & System Info:**
+  > "Check the Jenkins server status and show me the system information."
+* **List All Jobs / Pipelines:**
+  > "List all Jenkins jobs and their current build status."
+* **Trigger a Build:**
+  > "Trigger a build for the `<job-name>` job."
+* **Trigger a Parameterized Build:**
+  > "Run `<job-name>` with parameter `BRANCH=main` and `ENV=staging`."
+* **Check Build Status & Logs:**
+  > "Get the console output for the latest build of `<job-name>` and tell me why it failed."
+* **View Build History:**
+  > "Show me the last 5 builds for `<job-name>` along with their duration and status."
+* **Manage Queue & Nodes:**
+  > "Show the current Jenkins build queue and check if all agents/nodes are online."
+* **Enable or Disable a Job:**
+  > "Disable the `<job-name>` job in Jenkins."
