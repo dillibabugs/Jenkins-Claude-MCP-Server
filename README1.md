@@ -55,6 +55,15 @@ Now we are going to integrate Claude Desktop with our MCP server code. Follow th
 7. Click on the **Edit config** button.
 8. You will be taken to the file with name `claude_desktop_config` on your machine. Double-click and open the file.
 
+#Claude Desktop App Extensions - Manage Settings
+
+<img width="1454" height="949" alt="image" src="https://github.com/user-attachments/assets/d0a4f7fe-8216-40a0-b553-599c9af4fbf6" />
+
+#Calude MCP Settings
+
+<img width="1457" height="953" alt="image" src="https://github.com/user-attachments/assets/c1ad7be5-c759-49fa-9522-d7615d3d14b1" />
+
+
 # Add Jenkins MCP Server Configuration
 
 Add this block with required details inside `"mcpServers": { }`:
@@ -76,6 +85,11 @@ Add this block with required details inside `"mcpServers": { }`:
   }
 }
 ```
+### Claude Desktop Chat Interface
+
+<img width="1690" height="777" alt="Claude Desktop Chat Interface" src="https://github.com/user-attachments/assets/71085c16-007f-4e55-b859-1bb81c4311db" />
+
+
 
 Save the file.
 
@@ -101,6 +115,3 @@ Now open Claude Desktop and follow the steps below to check if the MCP server is
 
 Now go to the chat options and send prompts to manage Jenkins.
 
-### Claude Desktop Chat Interface
-
-<img width="1690" height="777" alt="Claude Desktop Chat Interface" src="https://github.com/user-attachments/assets/71085c16-007f-4e55-b859-1bb81c4311db" />
